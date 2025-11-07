@@ -4,6 +4,10 @@
 
 A Model Context Protocol (MCP) server that helps AI code editors find TypeScript symbol definitions in your codebase. This tool is particularly useful when you need to locate the original definition of imported symbols, classes, interfaces, or functions in a TypeScript project.
 
+<a href="https://glama.ai/mcp/servers/@runninghare/ts-def-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@runninghare/ts-def-mcp/badge" alt="TypeScript Definition Finder MCP server" />
+</a>
+
 ## Features
 
 - Finds original definitions of TypeScript symbols
